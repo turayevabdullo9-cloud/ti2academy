@@ -1,0 +1,6 @@
+{
+  "name": "EduCRM",
+  "description": "Professional O'quv Markaz Boshqaruv Tizimi (Learning Center CRM) - Talabalar, guruhlar, dars jadvali va moliya nazorati",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
